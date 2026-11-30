@@ -10,9 +10,32 @@ const bricolage = Bricolage_Grotesque({
   variable: "--font-bricolage",
 });
 
+const SITE_URL = "https://ayan.lpuehringer.dev";
+const DESCRIPTION =
+  "19 · studying IT at HTL Leonding. Full-stack web apps, developer tools and games. Looking for a software dev internship, summer 2027.";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "Muhammad Ayan · ayan2310",
-  description: "19 · studying IT at HTL Leonding. Full-stack web apps, developer tools and games. Looking for a software dev internship, summer 2027.",
+  description: DESCRIPTION,
+  alternates: { canonical: "/" },
+  authors: [{ name: "Muhammad Ayan", url: "https://github.com/ayan2310" }],
+  openGraph: {
+    type: "profile",
+    url: "/",
+    siteName: "Muhammad Ayan",
+    title: "Muhammad Ayan",
+    description: DESCRIPTION,
+    locale: "en",
+    firstName: "Muhammad",
+    lastName: "Ayan",
+    username: "ayan2310",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Muhammad Ayan",
+    description: DESCRIPTION,
+  },
 };
 
 export const viewport: Viewport = {
