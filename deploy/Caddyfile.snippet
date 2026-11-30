@@ -1,0 +1,14 @@
+# Appended to /etc/caddy/Caddyfile on CT 105. Tunnel r740 routes ayan.lpuehringer.dev → 192.168.178.12:8081.
+:8081 {
+	encode zstd gzip
+	reverse_proxy 127.0.0.1:3000
+
+	header {
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		X-Frame-Options DENY
+		Permissions-Policy "camera=(), microphone=(), geolocation=()"
+		-Server
+		-X-Powered-By
+	}
+}

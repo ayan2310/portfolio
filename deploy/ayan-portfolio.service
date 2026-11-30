@@ -1,0 +1,35 @@
+# /etc/systemd/system/ayan-portfolio.service on CT 105 (web). Installed by deploy/setup-server.sh.
+[Unit]
+Description=Muhammad Ayan portfolio (Next.js standalone)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=ayan-portfolio
+Group=ayan-portfolio
+WorkingDirectory=/opt/ayan-portfolio
+ExecStart=/usr/bin/node server.js
+Environment=NODE_ENV=production PORT=3000 HOSTNAME=127.0.0.1 NEXT_TELEMETRY_DISABLED=1
+# The container has 512 MB in total; Caddy and the static site share it.
+Environment=NODE_OPTIONS=--max-old-space-size=192
+# Optional GITHUB_TOKEN=... (classic token, no scopes). Without it, data refreshes over unauthenticated REST.
+EnvironmentFile=-/etc/ayan-portfolio.env
+MemoryMax=320M
+Restart=on-failure
+RestartSec=5
+
+# Hardening: the app only needs to write its ISR cache inside /opt/ayan-portfolio/.next.
+NoNewPrivileges=yes
+ProtectSystem=strict
+ReadWritePaths=/opt/ayan-portfolio/.next
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,16 @@
+# docker-compose.yml
+services:
+  portfolio:
+    build:
+      context: .
+      args:
+        GITHUB_TOKEN: ${GITHUB_TOKEN:-}
+    environment:
+      GITHUB_TOKEN: ${GITHUB_TOKEN:-}   # also needed at runtime for ISR revalidation
+    volumes:
+      - next-cache:/app/.next/cache   # keeps ISR pages and optimised images across restarts
+    ports:
+      - "127.0.0.1:3000:3000"
+    restart: unless-stopped
+volumes:
+  next-cache:

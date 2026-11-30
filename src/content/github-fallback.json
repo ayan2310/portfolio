@@ -1,0 +1,24 @@
+{
+  "fetchedAt": "2026-11-30",
+  "profile": {
+    "login": "ayan2310",
+    "name": "Muhammad Ayan",
+    "bio": "19 Studying IT in HTL Leonding",
+    "company": "HTL Leonding",
+    "location": "Linz, Austria",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/181332202?v=4",
+    "htmlUrl": "https://github.com/ayan2310",
+    "followers": 7,
+    "following": 10,
+    "publicRepos": 6
+  },
+  "now": [
+    { "nameWithOwner": "LPuehringerStudent/LeoWay", "name": "LeoWay", "url": "https://github.com/LPuehringerStudent/LeoWay", "stars": null, "language": "Java", "languageColor": "#b07219", "archived": false },
+    { "nameWithOwner": "LPuehringerStudent/ByteBrawl", "name": "ByteBrawl", "url": "https://github.com/LPuehringerStudent/ByteBrawl", "stars": null, "language": "C#", "languageColor": "#178600", "archived": false },
+    { "nameWithOwner": "auspex-lang/auspex", "name": "auspex", "description": "A minimal procedural database scripting language and SQL engine written in C.", "url": "https://github.com/auspex-lang/auspex", "stars": 3, "language": "C", "languageColor": "#555555", "archived": false }
+  ],
+  "earlier": [
+    { "nameWithOwner": "LPuehringerStudent/stadttopia", "name": "stadttopia", "description": "Mayor game built on the City of Linz's open data, where the city negotiates back", "url": "https://github.com/LPuehringerStudent/stadttopia", "stars": 1, "language": "GDScript", "languageColor": "#355570", "archived": false },
+    { "nameWithOwner": "LPuehringerStudent/EmberExchange", "name": "EmberExchange", "description": "Our SYP / WMC project: Laurenz, Timon, David I and Ayan", "url": "https://github.com/LPuehringerStudent/EmberExchange", "stars": 1, "language": "TypeScript", "languageColor": "#3178c6", "archived": true }
+  ]
+}
